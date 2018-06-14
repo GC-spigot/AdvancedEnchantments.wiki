@@ -3,6 +3,7 @@ This addition becomes valid with v3.4.0 update
 
 ***
 
+Setting enchantment type to '**REPEATING**', you unlock access to another flag '**time: (seconds)**', which let's set period in-between each enchantment activation:
 ```yaml
 feed:
   display: '%group-color%Feed'
@@ -22,7 +23,6 @@ feed:
         - 'ADD_FOOD:1'
 ```
 
-Setting enchantment type to '**REPEATING**', you unlock access to another flag '**time: (seconds)**', which let's set period in-between each enchantment activation. 
 
 This also allows setting **chances for activation** as shown in forward example:
 ```yaml
