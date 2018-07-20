@@ -46,6 +46,7 @@ player-command will make clicked player run specified commands. You can as well 
         - ''
         - '&b&lCOSTS &f$400'
 ```
+***
 To simply sell custom enchantment books define group to which it should target:
 ```yaml
       '4':
