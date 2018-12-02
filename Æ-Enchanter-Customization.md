@@ -36,7 +36,6 @@ player-command will make clicked player run specified commands. You can as well 
           type: PAPER
           id: 0
           force-glow: false
-        enchant-group: SIMPLE
         price: money:400
         name: '&f&lWhitescroll &7(Click to buy)'
         lore:
