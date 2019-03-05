@@ -15,5 +15,3 @@ Basic format for this flag is `<aoe> radius=<radius> target=<target> </aoe>`
 * * -> ally (all allied players in radius, requires supported Factions plugin)
 * * -> neutral (all neutral players in radius, requires supported Factions plugin)
 * * -> damageable (all players in radius which can be damaged by enchantment owner. This should be compatible with most plugins)
-
-You can use **%damaged name%** variable to get the damaged player's name
