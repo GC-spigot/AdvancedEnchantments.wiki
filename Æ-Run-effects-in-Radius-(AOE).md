@@ -2,13 +2,13 @@
 This addition becomes valid with v5.3.5 update
 
 ***
-**### Examples**
-* 'POTION:POISON:1:50 <aoe> radius=5 target=all </aoe>'
-* 'POTION:POISON:1:50 <aoe> radius=3 target=enemy </aoe>'
+### Examples
+* `'POTION:POISON:1:50 <aoe> radius=5 target=all </aoe>'`
+* `'POTION:POISON:1:50 <aoe> radius=3 target=enemy </aoe>'`
 
-**### Explanation**
-Basic format for this flag is "<aoe> radius=<radius> target=<target> </aoe>"
-* ► Radius: Any number which is > 0 (1, 2, ...)
+### Explanation
+Basic format for this flag is `<aoe> radius=<radius> target=<target> </aoe>`
+* ► Radius: Any number which is > 0, i.e.: (1, 2, ...)
 * ► Target: Targetted players, possibile targets:
 * * -> all (all players in radius)
 * * -> enemy (all enemy players in radius, requires supported Factions plugin)
