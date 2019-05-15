@@ -27,8 +27,6 @@ registerEffect(instance, "MULTIPLY_DAMAGE", new CustomEffect() {
         });
 ```
 
-
-** **
 This is an extremely powerful method. EffectActivationEvent gives you access to every essential
 you would need to create custom effects:
 ```
@@ -38,4 +36,14 @@ String getEnchantName() - returns enchant name
 LivingEntity getAttacker() - returns attacker entity
 LivingEntity getVictim() - returns victim entity (may be null, depends on AEnchantmentType, if there's 2 parties involved
 String[] getArgs() - returns arguments provided with effect line
+```
+
+Basic template of Custom Effect registration:
+```java
+ registerEffect(pluginInstance, "effectName", new CustomEffect() {
+            @Override
+            public boolean onEffectActivation(EffectActivationEvent event) {
+                return true;
+            }
+        });
 ```
