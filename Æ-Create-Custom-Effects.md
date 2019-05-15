@@ -5,7 +5,7 @@ This addition becomes valid with v5.6.5
 ### Registering Custom Effects
 Basic template of Custom Effect registration:
 ```java
- registerEffect(pluginInstance, "effectName", new CustomEffect() {
+ AEAPI.registerEffect(pluginInstance, "effectName", new CustomEffect() {
             @Override
             public boolean onEffectActivation(EffectActivationEvent event) {
                 return true;
@@ -30,7 +30,7 @@ String[] getArgs() - returns arguments provided with effect line
 This is an example of `MULTIPLY_DAMAGE:(multiplier)` effect, where `multiplier` argument would be
 a double.
 ```java
-registerEffect(instance, "MULTIPLY_DAMAGE", new CustomEffect() {
+AEAPI.registerEffect(instance, "MULTIPLY_DAMAGE", new CustomEffect() {
             @Override
             public boolean onEffectActivation(EffectActivationEvent event) {
                 if(!event.getEnchantmentType().equals(AEnchantmentType.ATTACK))
