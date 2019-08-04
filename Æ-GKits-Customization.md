@@ -18,3 +18,5 @@ customization:
     name: " "
     lore: []
 ```
+
+Full gkits.yml with this customization enabled: [https://pastebin.com/raw/e0mQKpPs](https://pastebin.com/raw/e0mQKpPs)
