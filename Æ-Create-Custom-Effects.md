@@ -24,6 +24,7 @@ String getEnchantName() - returns enchant name
 LivingEntity getAttacker() - returns attacker entity
 LivingEntity getVictim() - returns victim entity (may be null, depends on AEnchantmentType, if there's 2 parties involved
 String[] getArgs() - returns arguments provided with effect line
+LivingEntity event.getMainEntity() - returns main entity, specified by enchantments.yml effects line
 ```
 
 ### Example
