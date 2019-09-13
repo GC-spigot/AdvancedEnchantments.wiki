@@ -45,7 +45,7 @@ player-command will make clicked player run specified commands. You can as well 
         - ''
         - '&b&lCOSTS &f$400'
         console-command:
-          - 'ae giveitem %player% whitecroll 1'
+          - 'ae giveitem %player% whitescroll 1'
 ```
 ***
 To simply sell custom enchantment books define group to which it should target:
