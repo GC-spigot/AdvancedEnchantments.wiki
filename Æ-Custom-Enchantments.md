@@ -1,6 +1,6 @@
 ## Custom Enchantments List
 |Enchant Name|Description|Applies To|Group|Max Level|
-| ---------- | ------------------ | ------- | ------ | -- |
+| --------- | --------------------- | ------- | ------ | - |
 Jelly Legs|Chance to negate fall damage.|Boots|Ultimate|3|
 |Restore|Upon breaking, item has a chance to lose this enchantment and repair half of its durability|Tools|Ultimate|4|
 |Shuffle|Shuffles opponent's hotbar.|Armor|Simple|3|
