@@ -111,7 +111,7 @@ Jelly Legs|Chance to negate fall damage.|Boots|Ultimate|3|
 |Creeper Armor|Immune to explosive damage, at higher levels you take no knockback from them and they have a chance to heal you.|Armor|Ultimate|3|
 |Spirits|Chance to spawn blazes that heal yourself and your allies in combat.|Armor|Ultimate|10|
 |Bleed|Applies bleed stacks to enemies that decrease their movement speed.|Axe|Ultimate|6|
-|Kill Aura|Chance to kill multiple monsters\nin a stack each death event.|Swords|Legendary|5|
+|Kill Aura|Chance to kill multiple monsters in a stack each death event.|Swords|Legendary|5|
 |Lava Walker|Walk on Lava.|Boots|Legendary|1|
 |Impale|Deal HUGE amounts of damage to your opponent causing Slowness V for some time|Bow|Legendary|4|
 |Protection|Automatically heals and buffs all nearby faction allies.|Armor|Legendary|5|
@@ -188,8 +188,8 @@ Jelly Legs|Chance to negate fall damage.|Boots|Ultimate|3|
 |Neutralize|Negate all enemy defensive enchantment's for on the damage event that neutralize activates for This effect can stack with silence|Swords|Mastery|5|
 |Halloweenify|Replace your opponents helmet to a pumpkin for a short time.|Weapon|Mastery|5|
 |Mark of the Beast|Once an enemy is afflicted with the mark all incoming damage is increased by 2x for up to 5 seconds|Armor|Mastery|6|
-|Horrify|Chance to inflict enemies within a 32x32 radius with �6Horror�r.|Armor|Mastery|4|
-|Chain Lifesteal|A chance to regain health from multiple\nenemies near you damaged target based on level|Chestplate|Mastery|5|
+|Horrify|Chance to inflict enemies within a 32x32 radius with Horror.|Armor|Mastery|4|
+|Chain Lifesteal|A chance to regain health from multiple enemies near you damaged target based on level|Chestplate|Mastery|5|
 |Poltergeist|Immune to Nature's Wrath snare.|Boots|Mastery|3|
 |Feign Death|Chance to fake death and vanish for up to 6 seconds or until you have damaged a player (levelx) times|Armor|Mastery|4|
 |Soul Siphone|Proc'ing on outgoing damage events this enchant siphons souls and durability from enemies in large quantities!.|Armor|Mastery|4|
