@@ -1,4 +1,7 @@
 ## Custom Enchantments List
+
+This is **not the end** - you are able to create more enchantments yourself extremely simply.
+
 |Enchant Name|Description|Applies To|Group|Max Level|
 | --------- | --------------------- | ------- | ------ | - |
 Jelly Legs|Chance to negate fall damage.|Boots|Ultimate|3|
