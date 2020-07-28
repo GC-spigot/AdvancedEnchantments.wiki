@@ -1,4 +1,4 @@
-## Colored leather armor for GKits and Sets
+### Colored leather armor for GKits and Sets
 
 ***
 
