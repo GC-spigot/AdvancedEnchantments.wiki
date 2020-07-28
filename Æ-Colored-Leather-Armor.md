@@ -3,7 +3,7 @@
 ***
 
 How-to:
-Set leather armor color using "color: <r>;<g>;<b>"
+Set leather armor color using `color: <r>;<g>;<b>`
 * RGB is a color variant, you can find color numbers here: https://www.w3schools.com/colors/colors_picker.asp
 
 Example:
