@@ -2,6 +2,8 @@
 
 This is **not the end** - you are able to create more enchantments yourself extremely simply.
 
+[Click here to view the enchantments file](https://github.com/GC-spigot/AdvancedEnchantments/blob/master/enchantments.yml) 
+
 
 1.13+ only enchantments (these enchants will enable on 1.13+ only):
 |Enchant Name|Description|Applies To|Group|Max Level|
