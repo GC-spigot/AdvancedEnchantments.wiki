@@ -8,7 +8,7 @@ This is **not the end** - you are able to create more enchantments yourself extr
 | --------- | --------------------- | ------- | ------ | - |
 Strike|Chance to strike lightning at the opponent.|Trident|Simple|3|
 
-Enchants for 1.8.4 - latest minecraft version:
+Enchants for 1.8.4 - up to latest minecraft version:
 |Enchant Name|Description|Applies To|Group|Max Level|
 | --------- | --------------------- | ------- | ------ | - |
 Jelly Legs|Chance to negate fall damage.|Boots|Ultimate|3|
