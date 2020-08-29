@@ -7,6 +7,8 @@ This is **not the end** - you are able to create more enchantments yourself extr
 |Enchant Name|Description|Applies To|Group|Max Level|
 | --------- | --------------------- | ------- | ------ | - |
 Strike|Chance to strike lightning at the opponent.|Trident|Simple|3|
+Impact|Chance to double dealt damage.|Trident|Elite|4|
+Twinge|"Make your enemy bleed, if hit using melee attack.|Trident|Legendary|4|
 
 Enchants for 1.8.4 - up to latest minecraft version:
 |Enchant Name|Description|Applies To|Group|Max Level|
