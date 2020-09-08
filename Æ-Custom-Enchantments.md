@@ -5,16 +5,11 @@ This is **not the end** - you are able to create more enchantments yourself extr
 [Click here to view the enchantments file](https://github.com/GC-spigot/AdvancedEnchantments/blob/master/enchantments.yml) 
 
 
-1.13+ only enchantments (these enchants will enable on 1.13+ only):
 |Enchant Name|Description|Applies To|Group|Max Level|
 | --------- | --------------------- | ------- | ------ | - |
 Strike|Chance to strike lightning at the opponent.|Trident|Simple|3|
 Impact|Chance to double dealt damage.|Trident|Elite|4|
 Twinge|"Make your enemy bleed, if hit using melee attack.|Trident|Legendary|4|
-
-Enchants for 1.8.4 - up to latest minecraft version:
-|Enchant Name|Description|Applies To|Group|Max Level|
-| --------- | --------------------- | ------- | ------ | - |
 Jelly Legs|Chance to negate fall damage.|Boots|Ultimate|3|
 |Restore|Upon breaking, item has a chance to lose this enchantment and repair half of its durability|Tools|Ultimate|4|
 |Shuffle|Shuffles opponent's hotbar.|Armor|Simple|3|
