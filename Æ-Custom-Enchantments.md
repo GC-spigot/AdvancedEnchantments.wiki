@@ -4,6 +4,8 @@ This is **not the end** - you are able to create more enchantments yourself extr
 
 [Click here to view the enchantments file](https://github.com/GC-spigot/AdvancedEnchantments/blob/master/enchantments.yml) 
 
+All of these enchants are obtainable through Enchantment Table / Enchanter. You can pick which enchants are obtainable from enchantment table or disable it completely, same with enchanter.
+
 
 |Enchant Name|Description|Applies To|Group|Max Level|
 | --------- | --------------------- | ------- | ------ | - |
