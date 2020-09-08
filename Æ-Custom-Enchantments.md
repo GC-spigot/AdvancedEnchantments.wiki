@@ -9,7 +9,7 @@ This is **not the end** - you are able to create more enchantments yourself extr
 | --------- | --------------------- | ------- | ------ | - |
 Strike|Chance to strike lightning at the opponent.|Trident|Simple|3|
 Impact|Chance to double dealt damage.|Trident|Elite|4|
-Twinge|"Make your enemy bleed, if hit using melee attack.|Trident|Legendary|4|
+Twinge|Make your enemy bleed, if hit using melee attack.|Trident|Legendary|4|
 Jelly Legs|Chance to negate fall damage.|Boots|Ultimate|3|
 |Restore|Upon breaking, item has a chance to lose this enchantment and repair half of its durability|Tools|Ultimate|4|
 |Shuffle|Shuffles opponent's hotbar.|Armor|Simple|3|
